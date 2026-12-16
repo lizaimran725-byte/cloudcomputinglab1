@@ -1,1 +1,2 @@
 cloud computing provides computing services over the onternet.
+cloud resources can be used on demand.
